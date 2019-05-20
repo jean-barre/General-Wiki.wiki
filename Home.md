@@ -8,3 +8,11 @@ Here you will find documentation about programming theory, development specifica
 [C++ 11](CPP11)  
 [GNU Debugger](GDB)  
 [Network Programming](Network)  
+
+### Theory
+[Algorithm](Algorithm)
+[Design Patterns](Algorithm)
+[Threads](Thread)
+
+### eXtended Reality
+[XR](XR)
