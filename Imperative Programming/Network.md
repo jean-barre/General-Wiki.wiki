@@ -6,7 +6,7 @@ with each other. One socket(node) listens on a particular port at an IP, while
 other socket reaches out to the other to form a connection. Server forms the
 listener socket while client reaches out to the server.
 
-![alt text](socket_server.png "Socket server")
+![alt text](img/socket_server.png "Socket server")
 
 **socket creation**  
 `int sockfd = socket(domain, type, protocol)`
