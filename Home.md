@@ -11,7 +11,7 @@ Here you will find documentation about programming theory, development specifica
 
 ### Theory
 [Algorithm](Algorithm)  
-[Design Patterns](Algorithm)  
+[Design Patterns](Design_Patterns)  
 [Threads](Thread)  
 
 ### eXtended Reality
