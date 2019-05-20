@@ -10,9 +10,9 @@ Here you will find documentation about programming theory, development specifica
 [Network Programming](Network)  
 
 ### Theory
-[Algorithm](Algorithm)
-[Design Patterns](Algorithm)
-[Threads](Thread)
+[Algorithm](Algorithm)  
+[Design Patterns](Algorithm)  
+[Threads](Thread)  
 
 ### eXtended Reality
-[XR](XR)
+[XR](XR)  
