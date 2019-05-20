@@ -4,7 +4,7 @@ Here you will find documentation about programming theory, development specifica
 
 ##### Table of Contents
 ### Imperative Programming
-[C++](../CPP)  
-[C++ 11](../CPP11)  
-[GNU Debugger](../GDB)  
-[Network Programming](../Network)  
+[C++](CPP)  
+[C++ 11](CPP11)  
+[GNU Debugger](GDB)  
+[Network Programming](Network)  
