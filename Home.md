@@ -9,7 +9,7 @@ Here you will find documentation about programming theory, development specifica
 [GNU Debugger](GDB)  
 [Network Programming](Network)  
 [Moving from C++ to C#](CPPtoC%23)  
-iTerm, git, vim, Mosquitto [Notices] (Programming_notice)
+iTerm, git, vim, Mosquitto [Notices](Programming_notice)
 
 ### Theory
 [Algorithm](Algorithm)  
