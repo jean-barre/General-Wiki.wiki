@@ -3,12 +3,13 @@ Welcome to the General-Wiki!
 Here you will find documentation about programming theory, development specifications and tools.
 
 ##### Table of Contents
-### Imperative Programming
+### Programming
 [C++](CPP)  
 [C++ 11](CPP11)  
 [GNU Debugger](GDB)  
 [Network Programming](Network)  
 [Moving from C++ to C#](CPPtoC%23)  
+iTerm, git, vim, Mosquitto [Notices] (Programming_notice)
 
 ### Theory
 [Algorithm](Algorithm)  
