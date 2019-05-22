@@ -1,3 +1,20 @@
+## 0. State of Art
+
+The following SDK were mentioned during my research:
+
+- Wikitude SDK
+- Kudan AR SDK
+- Simple CV
+- Vuforia AR SDK
+- ARKit
+- ARCore
+- AR.js
+- ARToolKit
+- AR Foundation
+- Spark AR Studio (Facebook)
+- WayRay (Automotive)
+- ViewAR
+
 ## 1. Vuforia
 ```
 Create an ARCamera (Vuforia GameObject)
