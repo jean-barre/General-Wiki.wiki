@@ -1,11 +1,11 @@
 Hebergement libre:
-chatons https://chatons.org/
-superglue
-framasoft
-yunahost (debian)
+- chatons https://chatons.org/
+- superglue
+- framasoft
+- yunahost (debian)
 
 Social network libre:
-mastodon
+- mastodon
 
-Projet green:
-Midisprout
+Green project:
+- Midisprout
