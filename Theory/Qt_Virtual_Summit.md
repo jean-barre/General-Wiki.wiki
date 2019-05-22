@@ -1,4 +1,6 @@
-1. State of Art
+> This document gathers information collected during the **Qt Virtual Summit** which took place on the 12-13-14 February 2019.
+
+## 1. State of Art
 
 - Qt for Python launched before Xmas 2018.
 - Qt for WebAssembly launched in autumn 2018.
@@ -14,12 +16,13 @@
     - Cross platform graphics: OpenGL, Vulkans, DirectX, Metal (2020)
     - Unify 2D and 3D architecture, AR/VR
 
-2. Qt for WebAssembly
+## 2. Qt for WebAssembly
 
-Interest:
+Purpose:
 - build once and deploy everywhere with no install.
-- sandbox for security.
+- sandbox for security.  
 
+Introduction:
 - WebAssembly is a webstandard for binary support.
 - Emscripten: toolchain with LLVM (C++) compiler
 - Need to compile Qt from sources using:
@@ -32,13 +35,13 @@ Interest:
     - WebSocket (QWebSocket): any host
     - WebSocket (QAbstractSocket): Websockify
 
-3. Qt for MicroController
+## 3. Qt for MicroController
 
 - Qt Lite producees smaller binaries.
 - targets are: iMX6-7-8, Yocto, RTEMs
 - Boot 2 Qt
 
-4. Qt in Automation: Smart Building / Farming / Grids
+## 4. Qt in Automation: Smart Building / Farming / Grids
 
 - Protocols:
     - Qt OPC UA
@@ -46,75 +49,79 @@ Interest:
     - Flexible communicatio: MQTT and CoAP
 - also using QtWebGL and Qt WebAssembly
 
-5. Qt for Python
+## 5. Qt for Python
 
 Why Python:
-    - according to StackOverflow: 7th most popular, 3rd most loved, 1st most wanted.
-    - Tiobe Index
-    - Linux Journal
+- according to StackOverflow: 7th most popular, 3rd most loved, 1st most wanted.
+- Tiobe Index
+- Linux Journal
 
 Pros of Python:
-Dynamically typed.
-Fast prototyping.
-No memory management.
+- Dynamically typed
+- Fast prototyping
+- No memory management
 
-Shiboken2 with Clang make the mix between the two languages.
-Coding Style is impacted using both underscore_names (Py) and camelCaseNames (Qt).
-Install using: $ pip install PySide2
+Shiboken2 with Clang make the mix between the two languages.  
+Coding Style is impacted using both underscore_names (Py) and camelCaseNames (Qt).  
+Install using: `$ pip install PySide2`
 
-6. Qt Widget
+## 6. Qt Widget
 https://www.youtube.com/watch?v=Rav8AIXt_40
 
-7. Qt Internationalization & Localization
+## 7. Qt Internationalization & Localization
 
 Prepare applications for translation: APIs
-    - tr() in c++, qsTr() in qml
-    - tr() is a macro defined in QObject -> it has the notion of the context.
-    - the context is usually the class where it is called (or qml file).
-    - also a disambiguation argument.
-    - and an integer context for plural management.
+- `tr()` in c++, qsTr() in qml
+- `tr()` is a macro defined in QObject -> it has the notion of the context.
+- the context is usually the class where it is called (or qml file).
+- also a disambiguation argument.
+- and an integer context for plural management.
 It should be used:
---
+```cpp
 MyClass::tr("hello");
 QCoreApplication::translate("MyClass", "hello");
---
+
 tr("My name is %1").arg(firstName);
---
+
 tr("Found %ln item(s", nullptr, n); // %ln refers to localized ...
---
+
 static const char *str = QT_TRANSLATE_NOOP("MyClass", "hello");
 tr(str);
+```
 
-lupdate scans all the sources files for string and context with Qt Linguist and
-produces a myapp_de.ts.
-lconvert make this file in a comprehensive format for translation.
-lrelease produce myapp_de.qm for the application.
+**lupdate** scans all the sources files for string and context with Qt Linguist and
+produces a myapp_de.ts.  
+**lconvert** make this file in a comprehensive format for translation.  
+**lrelease** produce myapp_de.qm for the application.  
 
 in the .pro file:
+```
 TRANSLATIONS = i18n/myapp_de.ts \
                 i18n/myapp_en.ts
+
 OTHER_FILES = $$TRANSLATIONS
-Tools -> Linguist -> lupdate
+```
+Tools -> Linguist -> lupdate  
 on the file click right and open with Qt Linguist.
 
-Install the translation in main.cpp.
+Install the translation in main.cpp.  
+```cpp
 QTranslator qtTranslator, appTranslator;
 if (qtTranslator.load(QLocal(), QLatin1String(...)
     app.install(qtTranslator);
+```
 
 QQmlApplicationEngine automatically loads files with a specific format from i18n
-repertory.
-C++ use QT_RESTRICTED_CAST_FROM_ASCII
-Set the language from the settings, not the environment.
-lupdate interprets specific comments starting with //: my context from
-helping translators.
+repertory.  
+C++ use `QT_RESTRICTED_CAST_FROM_ASCII`  
+Set the language from the settings, not the environment.  
+lupdate interprets specific comments starting with `//:` my context for helping translators.  
 
-Qlocale for formatting, managing the currency, time and data size.
-See QString::localAwareCompare() and QCollator.
+**Qlocale** for formatting, managing the currency, time and data size.  
+See `QString::localAwareCompare()` and `QCollator`.
 
-In QML setNewDefaultLocal to update the language on the fly but this is a bit of
-work and it is recommanded to relaunch the application.
+In QML use setNewDefaultLocal to update the language on the fly but this is a bit of work and it is recommanded to relaunch the application.  
 
-8. Designers and Qt Developers
+## 8. Designers and Qt Developers
 
 See Photoshop Bridge for PSD exportation.
