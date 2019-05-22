@@ -15,6 +15,8 @@ iTerm, git, vim, Mosquitto [Notices](Programming_notice)
 [Algorithm](Algorithm)  
 [Design Patterns](Design_Patterns)  
 [Threads](Thread)  
+[Computer Vision](OpenCV)  
+Notes about [OS and boot](OS_notes)  
 
 ### eXtended Reality
 [XR](XR)  
