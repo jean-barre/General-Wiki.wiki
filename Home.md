@@ -17,6 +17,8 @@ iTerm, git, vim, Mosquitto [Notices](Programming_notice)
 [Threads](Thread)  
 [Computer Vision](OpenCV)  
 Notes about [OS and boot](OS_notes)  
+Notes taken during a [Qt Virtual Summit](Qt_Virtual_Summit)  
+Notes about [free and inspiring projects](Inspiring_Tech)  
 
 ### eXtended Reality
 [XR](XR)  
