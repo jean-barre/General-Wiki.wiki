@@ -24,4 +24,4 @@ Notes about [free and inspiring projects](Inspiring_Tech)
 [XR](XR)  
 [XR inspiring projects](XR-projects)  
 [AR SDKs](AR_SDK_experimentation) state of art and experimentations  
-[Unity3D learning notes](Unity-learning-notes)  
+[Unity3D learning notes](Unity3D-learning-notes)  
