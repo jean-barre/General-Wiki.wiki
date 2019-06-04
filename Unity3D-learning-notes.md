@@ -3,8 +3,21 @@ A user friendly **Collaborate** option of Unity provides versioning through the 
 A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069) integrates a user interface for Git versioning in the editor. If configured, it also manages large file storage (Git LFS 2.0).
 
 ### General  
+- Make use of layers, mainly as background and foreground.
 - User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`.  
 - A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.  
+
+#### Populating the scene
+In order to populate a scene with models and behaviors, here are the main steps:
+- Drag a Sprite from the imported assets to the project hierarchy.
+- Scale it.
+- Give it an associated script and fill the initialization (`private void Start()`) method.
+- Optionally: assign it a Collider.
+- Optionally: assign it a RigidBody.
+- Store it as a prefab.
+- Enable and disable it accordingly to the story/game.
+- React to user input.
+- Animate objects on creation, movement and/or destruction.
 
 ### Conventional
 - Store every scene in a directory called **_Scenes** in the Assets.
