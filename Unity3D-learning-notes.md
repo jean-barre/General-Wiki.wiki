@@ -4,6 +4,7 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 
 ### General  
 - User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`.  
+- A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.  
 
 ### Conventional
 - Store every scene in a directory called **_Scenes** in the Assets.
@@ -14,3 +15,4 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 - The background is a Shader applied to a specifically created Material. This material is then set as component to a 3D Asset Quad. A background overlay can be set using a Sprite as Quad's child.
 - Best practice is to use different layers (background and foreground).
 - The player is a Sprite dragged in the project. A C# script is assigned to it in order to set the initial position of this player.
+- Collision between two objects is detected by setting a 2D Collider (Box or Circle) to both object, a RigidBody to one of them and to check the 'isTrigger' box.
