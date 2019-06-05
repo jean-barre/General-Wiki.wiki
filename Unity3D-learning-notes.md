@@ -5,7 +5,8 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 ### General  
 - Make use of layers, mainly as background and foreground.
 - User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`.  
-- A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.  
+- A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.
+- A GameManager is useful for managing the global state machine.
 
 #### Populating the scene
 In order to populate a scene with models and behaviors, here are the main steps:
@@ -19,9 +20,12 @@ In order to populate a scene with models and behaviors, here are the main steps:
 - React to user input.
 - Animate objects on creation, movement and/or destruction.
 
-### Conventional
+In order to make communications between different GameObjects, it is necessary to have a reference.
+This reference can be a `public property`/`[SerializeField]` set in the Inspector or it can be a property initialized using the `GetComponent<>` generic function. According to the community, there is not much difference between the two except that the first one is better for performance, the second one is more robust (see if you edit the property name).
+
+### Conventions
 - Store every scene in a directory called **_Scenes** in the Assets.
-- Store every prefab in a directory called **Prefabs** in the Assets. A prefab is useful in order to create several instances of the same GameObject. Hitting the `Apply` button of an instance would affect the prefab parameters.  
+- Store every prefab in a directory called **Prefabs** in the Assets. A prefab is useful in order to create several instances of the same GameObject. Hitting the `Apply` button of an instance would affect the prefab parameters.
 - Name any private variable starting with an underscore.
 
 ### 2D Games
@@ -29,3 +33,7 @@ In order to populate a scene with models and behaviors, here are the main steps:
 - Best practice is to use different layers (background and foreground).
 - The player is a Sprite dragged in the project. A C# script is assigned to it in order to set the initial position of this player.
 - Collision between two objects is detected by setting a 2D Collider (Box or Circle) to both object, a RigidBody to one of them and to check the 'isTrigger' box.
+
+### UI
+- any UI element is placed in a Canvas. It is useful this Canvas holds a `UIManager`script.
+- use Anchors to make good positioning.
