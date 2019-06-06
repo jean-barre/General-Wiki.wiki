@@ -50,3 +50,4 @@ In order to give a GameObject a dynamic animation system, it is necessary to pla
 - Create transition between those states in the Animator Window
 - Create parameters and conditions for those transitions to be triggered
 - Create a dedicated script and assign it to the GameObject
+- Set a handle to the Animator and use methods such as `SetBool(string name, bool value)` to edit transitions parameter
