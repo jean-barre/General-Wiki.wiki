@@ -3,37 +3,50 @@ A user friendly **Collaborate** option of Unity provides versioning through the 
 A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069) integrates a user interface for Git versioning in the editor. If configured, it also manages large file storage (Git LFS 2.0).
 
 ### General  
-- Make use of layers, mainly as background and foreground.
-- User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`.  
+- Make use of layers, mainly as background and foreground
+- User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`. 
 - A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.
-- A GameManager is useful for managing the global state machine.
+- A GameManager is useful for managing the global state machine
 
 #### Populating the scene
 In order to populate a scene with models and behaviors, here are the main steps:
-- Drag a Sprite from the imported assets to the project hierarchy.
-- Scale it.
-- Give it an associated script and fill the initialization (`private void Start()`) method.
-- Optionally: assign it a Collider.
-- Optionally: assign it a RigidBody.
-- Store it as a prefab.
-- Enable and disable it accordingly to the story/game.
-- React to user input.
-- Animate objects on creation, movement and/or destruction.
+- Drag a Sprite from the imported assets to the project hierarchy
+- Scale it
+- Give it an associated script and fill the initialization (`private void Start()`) method
+- Optionally: assign it a Collider
+- Optionally: assign it a RigidBody
+- Store it as a prefab
+- Enable and disable it accordingly to the story/game
+- React to user input
+- Animate objects on creation, movement and/or destruction
 
 In order to make communications between different GameObjects, it is necessary to have a reference.
 This reference can be a `public property`/`[SerializeField]` set in the Inspector or it can be a property initialized using the `GetComponent<>` generic function. According to the community, there is not much difference between the two except that the first one is better for performance, the second one is more robust (see if you edit the property name).
 
 ### Conventions
-- Store every scene in a directory called **_Scenes** in the Assets.
+- Store every scene in a directory called **_Scenes** in the Assets
 - Store every prefab in a directory called **Prefabs** in the Assets. A prefab is useful in order to create several instances of the same GameObject. Hitting the `Apply` button of an instance would affect the prefab parameters.
-- Name any private variable starting with an underscore.
+- Name any private variable starting with an underscore
 
 ### 2D Games
 - The background is a Shader applied to a specifically created Material. This material is then set as component to a 3D Asset Quad. A background overlay can be set using a Sprite as Quad's child.
-- Best practice is to use different layers (background and foreground).
-- The player is a Sprite dragged in the project. A C# script is assigned to it in order to set the initial position of this player.
-- Collision between two objects is detected by setting a 2D Collider (Box or Circle) to both object, a RigidBody to one of them and to check the 'isTrigger' box.
+- Best practice is to use different layers (background and foreground)
+- The player is a Sprite dragged in the project. A C# script is assigned to it in order to set the initial position of this player
+- Collision between two objects is detected by setting a 2D Collider (Box or Circle) to both object, a RigidBody to one of them and to check the 'isTrigger' box
 
 ### UI
-- any UI element is placed in a Canvas. It is useful this Canvas holds a `UIManager`script.
-- use Anchors to make good positioning.
+- Any UI element is placed in a Canvas. It is useful this Canvas holds a `UIManager`script
+- Use Anchors to make good positioning
+
+### Audio Content
+- Assign an `AudioSource` component to the GameObject responsible for the audio trigger
+- Get a reference using the `GetComponent<AudioSource>()` method
+- Call the `Play()` method on the reference when needed
+NB: the `AudioSource.PlayClipAtPoint(AudioClip, Camera.main.transform.position, 1f)` can be useful if the GameObject has to be destroyed.
+
+### Animations
+In order to give a GameObject a dynamic animation system, it is necessary to play with the Animator.
+- Create as many animation clips (in the Animation Window) as there are states for the GameObject (ex: idle, turn left, turn right)
+- Create transition between those states in the Animator Window
+- Create parameters and conditions for those transitions to be triggered
+- Create a dedicated script and assign it to the GameObject
