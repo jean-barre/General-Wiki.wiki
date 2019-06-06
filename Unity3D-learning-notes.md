@@ -8,7 +8,6 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 - A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.
 - A GameManager is useful for managing the global state machine
 
-
 It is usual to make use of the **PostProcessing v2** package. From Unity 2018.2+ it can be imported through `Window > Package Manager`. Otherwise it can be cloned from (Github)[https://github.com/Unity-Technologies/PostProcessing].  
 - Add a specific "Post Processing" layer to the Game
 - Add the `Post Processing Layer` component to the main camera. Set its layer to the freshly created
@@ -40,6 +39,10 @@ This reference can be a `public property`/`[SerializeField]` set in the Inspecto
 - The player is a Sprite dragged in the project. A C# script is assigned to it in order to set the initial position of this player
 - Collision between two objects is detected by setting a 2D Collider (Box or Circle) to both object, a RigidBody to one of them and to check the 'isTrigger' box
 
+### 3D Games
+- A CharacterController is dedicated to first or third person games since it provides a `Move(Vector3)` method
+- Constraint character move to the surface using the Bake option of the Navigation Window for the ground. Then set a **Nav Mesh Agent** to the character
+
 ### UI
 - Any UI element is placed in a Canvas. It is useful this Canvas holds a `UIManager`script
 - Use Anchors to make good positioning
@@ -49,6 +52,9 @@ This reference can be a `public property`/`[SerializeField]` set in the Inspecto
 - Get a reference using the `GetComponent<AudioSource>()` method
 - Call the `Play()` method on the reference when needed
 NB: the `AudioSource.PlayClipAtPoint(AudioClip, Camera.main.transform.position, 1f)` can be useful if the GameObject has to be destroyed.
+
+### Lighting
+It is controlled by Light specific game objects such as **Directional Light**, **Point Light** or **Reflection Probe** and by parameters of Shaders: Metallic, Smoothness and Normal Map.
 
 ### Animations
 In order to give a GameObject a dynamic animation system, it is necessary to play with the Animator.
