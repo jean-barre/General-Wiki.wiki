@@ -8,6 +8,12 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 - A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.
 - A GameManager is useful for managing the global state machine
 
+
+It is usual to make use of the **PostProcessing v2** package. From Unity 2018.2+ it can be imported through `Window > Package Manager`. Otherwise it can be cloned from (Github)[https://github.com/Unity-Technologies/PostProcessing].  
+- Add a specific "Post Processing" layer to the Game
+- Add the `Post Processing Layer` component to the main camera. Set its layer to the freshly created
+- Create an empty GameObject, set its layer to the right one and add a `Post Processing Volume` component to it
+
 #### Populating the scene
 In order to populate a scene with models and behaviors, here are the main steps:
 - Drag a Sprite from the imported assets to the project hierarchy
