@@ -1,7 +1,3 @@
-# Augmented / Virtual / Mixed Reality
-
-## Virtual Reality
-
 ### Headset benchmark
 Oculus and HTC work with a PC.  
 PSVR works with a PS4.
