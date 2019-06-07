@@ -21,7 +21,8 @@ Notes taken during a [Qt Virtual Summit](Qt_Virtual_Summit)
 Notes about [free and inspiring projects](Inspiring_Tech)  
 
 ### eXtended Reality
-[XR](XR)  
 [XR inspiring projects](XR-projects)  
+[XR places and events](XR-places-events)  
+[VR Platforms and SDK](VR-Platforms-and-SDK)  
 [AR SDKs](AR_SDK_experimentation) state of art and experimentations  
 [Unity3D learning notes](Unity3D-learning-notes)  
