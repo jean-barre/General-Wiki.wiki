@@ -42,6 +42,8 @@ This reference can be a `public property`/`[SerializeField]` set in the Inspecto
 ### 3D Games
 - A CharacterController is dedicated to first or third person games since it provides a `Move(Vector3)` method
 - Constraint character move to the surface using the Bake option of the Navigation Window for the ground. Then set a **Nav Mesh Agent** to the character
+- Collision is also detected using Collider. A `OnTriggerStay(Collider)` method also exists to be called at every frame as long as the collision remains.
+- Prevent visual collisions by adding layers. Then set a new Camera with the **Depth only** clear flag and a Culling mask on the new layer. All child object are set to the new layer.
 
 ### UI
 - Any UI element is placed in a Canvas. It is useful this Canvas holds a `UIManager`script
@@ -63,3 +65,23 @@ In order to give a GameObject a dynamic animation system, it is necessary to pla
 - Create parameters and conditions for those transitions to be triggered
 - Create a dedicated script and assign it to the GameObject
 - Set a handle to the Animator and use methods such as `SetBool(string name, bool value)` to edit transitions parameter
+
+### Post Processing
+It is usual to set the **Color Space** to Linear: `Edit > Project Settings > Player > Color Space`. Another great trick is using Post Processing Profile:
+- Import the Post Processing stack from the Asset Store
+- Create a Post Processing Profile in your project
+- Add a Post Processing Behavior script component to the main camera
+- Set the Post Processing Profile as the parameter of this component
+Then work on the Post Processing Profile:
+- Keep the Fog checked
+- Enable Antialiasing
+- Enable Ambiant Occlusion: it helps to feel perspective
+- Enable Depth of field to focus on specific regions of the vision field
+- Enable Motion blur to blur the view when the camera moves
+- Enable Bloom to play with light intensity. Nevertheless, it may flick a bit: Check the Anti Flicker option
+- Enable Color Grading to make the Images blend all together: 
+    - Turn the Tonemapper to Filmic in order to make a cinematic feeling
+    - Play with color curves
+    - Turn intensity of Chromatic aberration to one to make a Fisheye effect
+- Enable the Vignette effect to focus on the center of the scene
+
