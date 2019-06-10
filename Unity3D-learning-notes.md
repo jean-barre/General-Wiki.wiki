@@ -7,6 +7,7 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 - User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`. 
 - A coroutine is made for delayed actions. Its return type is `IEnumerator`. If a coroutine is called from a destroyed object, it won't yield.
 - A GameManager is useful for managing the global state machine
+- `PlayerPrefs` is a good way to store information between game session
 
 It is usual to make use of the **PostProcessing v2** package. From Unity 2018.2+ it can be imported through `Window > Package Manager`. Otherwise it can be cloned from (Github)[https://github.com/Unity-Technologies/PostProcessing].  
 - Add a specific "Post Processing" layer to the Game
