@@ -11,7 +11,8 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 It is usual to make use of the **PostProcessing v2** package. From Unity 2018.2+ it can be imported through `Window > Package Manager`. Otherwise it can be cloned from (Github)[https://github.com/Unity-Technologies/PostProcessing].  
 - Add a specific "Post Processing" layer to the Game
 - Add the `Post Processing Layer` component to the main camera. Set its layer to the freshly created
-- Create an empty GameObject, set its layer to the right one and add a `Post Processing Volume` component to it
+- Create an empty GameObject, set its layer to the right one and add a `Post Processing Volume` component to it  
+The profile design may require to turn the Color Player settings from Gamma to Linear. Be aware this might increase the application CPU usage.
 
 #### Populating the scene
 In order to populate a scene with models and behaviors, here are the main steps:
@@ -85,3 +86,15 @@ Then work on the Post Processing Profile:
     - Turn intensity of Chromatic aberration to one to make a Fisheye effect
 - Enable the Vignette effect to focus on the center of the scene
 
+### Co-Op Mode
+Setup:
+- Rename your scene to Single Player
+- Duplicate it to the Co-Op one
+- Open the Co-Op scene
+- Drag two players to the scene, set a color for each one
+- Draw a Main Menu in a New Scene:
+    - Unity Samples UI (from the Asset Store) might be helpful
+    - Set a Single Player and a Co-Op Mode Buttons
+    - Create a MainMenu C# script loading the right scene when those buttons are clicked
+- Move out from the Player script any general action
+- Next is coming soon...
