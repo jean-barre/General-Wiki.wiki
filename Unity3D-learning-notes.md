@@ -10,7 +10,7 @@ A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/too
 - `PlayerPrefs` is a good way to store information between game session
 - Export to Mobile using the Standard Assets package which features Cross Platform Input
 - Disabling renderers might help to have good performance on Mobile platforms
-- A handle can be set using a SerializeField, or using the `GameObject.Find(string)` method or using the `GameObject.FindObjectWithTag(string)` method.
+- A handle can be set using a SerializeField, or using the `GameObject.Find(string)` method or using the `GameObject.FindWithTag(string)` method.
 
 It is usual to make use of the **PostProcessing v2** package. From Unity 2018.2+ it can be imported through `Window > Package Manager`. Otherwise it can be cloned from (Github)[https://github.com/Unity-Technologies/PostProcessing].  
 - Add a specific "Post Processing" layer to the Game
