@@ -19,6 +19,7 @@ iTerm, git, vim, Mosquitto [Notices](Programming_notice)
 Notes about [OS and boot](OS_notes)  
 Notes taken during a [Qt Virtual Summit](Qt_Virtual_Summit)  
 Notes about [free and inspiring projects](Inspiring_Tech)  
+Notes about [Cultural mediation](Cultural-mediation)  
 
 ### eXtended Reality
 [XR inspiring projects](XR-projects)  
