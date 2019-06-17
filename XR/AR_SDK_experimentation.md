@@ -17,21 +17,50 @@ The following SDK were mentioned during my research:
 
 ## 1. Vuforia
 Here are the main steps for building a Vuforia App using Unity.
-```
-Create an ARCamera (Vuforia GameObject).
-Remove the original camera.
-Activate the Vuforia XR Settings in Player settings.
-Import a database dowloaded from the Vuforia Developer Portal.
-In the menu `Window > Vuforia Configuration` set the Vuforia App License key and activate the database.
-Set a Vuforia Asset Target and its database.
-Set a GameObject to appear when the "target" is detected.
-```
+
+0. Create an empty 3D Unity project.
+1. Create an ARCamera (Vuforia GameObject). It will import the Vuforia package / assets.
+2. Remove the original camera and light.
+3. Switch the target platform to mobile `File > Build Settings`.  
+Check the `Development Build` and `Script Debugging` options if needed.
+4. Go to `Project Settings > Player Settings`:
+    - Set a Package Name
+    - Set Minimum API Level to 7.0
+    - Uncheck the Android TV Compatibility option
+    - Check the Vuforia Augmented Reality Supported option of the XR Settings
+5. (opt) Enable the ARCore support in Vuforia Engine following this [guide](https://library.vuforia.com/content/vuforia-library/en/articles/Solution/arcore-with-vuforia.html)
+6. Import a database dowloaded from the Vuforia Developer Portal
+7. In the menu `Window > Vuforia Configuration`:
+    - Set the Vuforia App License key
+    - if needed, activate the database
+    - if needed, Enable the Track Device Pose and Set Tracking Mode to POSITIONAL for Extended Tracking
+8. Set a Vuforia Asset Target and its Database file.
+9. Set a GameObject to appear when the "target" is detected. It must be set as a child of the Target GameObject.
+
 According to the type of the input target (image, model or physical object), the Vuforia Asset Target and the database design is different.
 - Image: import an image to a dataset and set it to an ImageTarget
 - Model: use the *Model Target Generator* (MTG) to convert an existing 3D model into a Vuforia Engine dataset and set it to a ModelTarget.
 - Object: use the *Vuforia Object Scanner* (Android App) to scan a physical object, export it as an Object Data file and set the dataset to an ObjectTarget. 
- 
+
 A version using a plane material has to be explored.
+
+App test: One Image Target with a 3D Cube on it
+APK size: 61,4MB
+CPU profil:
+- Application launch (from 0 to 8 seconds): the CPU usage vary between 9 and 34%
+- Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 14%
+
+Vuforia offered Virtual Buttons, understand a GameObject placed over a Target which detects when it is covered by user's hand. In order to impliment it, repeat the above Steps 0 to 8 and follow with:
+9. Select the Target and in the Behaviour Script component, unfold the Advanced options and Click to `Add Virtual Button`
+10. Set a name to the Virtual Button in its Behaviour Script and increase the sensitivity to HIGH
+11. Set a position and size accordingly to the [Optimization recommendations](https://library.vuforia.com/content/vuforia-library/en/articles/Solution/Optimizing-Target-Detection-and-Tracking-Stability.html)
+12. Set a child GameObject to appear and act as a Button UI, the Virtual Button itself is not visible.
+
+App test: One Image Target with a Virtual Button and a 3D Cube on it
+APK size: 61,4MB
+CPU profil:
+- Application launch (from 0 to 8 seconds): the CPU usage vary between 9 and 31%
+- Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 16.5%
 
 ## 2. ARCore
 
