@@ -43,25 +43,25 @@ According to the type of the input target (image, model or physical object), the
 - Object: use the *Vuforia Object Scanner* (Android App) to scan a physical object, export it as an Object Data file and set the dataset to an ObjectTarget. 
 
 A version using a plane material has to be explored.
-
-App test: One Image Target with a 3D Cube on it
-APK size: 61,4MB
+```
+App test: One Image Target with a 3D Cube on it  
+APK size: 61,4MB  
 CPU profil:
 - Application launch (from 0 to 8 seconds): the CPU usage vary between 9 and 34%
 - Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 14%
-
+```
 Vuforia offered Virtual Buttons, understand a GameObject placed over a Target which detects when it is covered by user's hand. In order to impliment it, repeat the above Steps 0 to 8 and follow with:
 9. Select the Target and in the Behaviour Script component, unfold the Advanced options and Click to `Add Virtual Button`
 10. Set a name to the Virtual Button in its Behaviour Script and increase the sensitivity to HIGH
 11. Set a position and size accordingly to the [Optimization recommendations](https://library.vuforia.com/content/vuforia-library/en/articles/Solution/Optimizing-Target-Detection-and-Tracking-Stability.html)
 12. Set a child GameObject to appear and act as a Button UI, the Virtual Button itself is not visible.
-
-App test: One Image Target with a Virtual Button and a 3D Cube on it
-APK size: 61,4MB
+```
+App test: One Image Target with a Virtual Button and a 3D Cube on it  
+APK size: 61,4MB  
 CPU profil:
 - Application launch (from 0 to 8 seconds): the CPU usage vary between 9 and 31%
 - Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 16.5%
-
+```
 ## 2. ARCore
 
 *HelloAR*: detect any horizontal and vertical plane. Display a 3D Andy when a hit
