@@ -16,7 +16,11 @@ The following SDK were mentioned during my research:
 - ViewAR
 
 ## 1. Vuforia
-Here are the main steps for building a Vuforia App using Unity.
+> In order to experiment this SDK features, you can import the Vuforia Sample Core from the Unity Asset Store in a new 3D project. It should automatically set the Sample Scenes in the Build Settings. Once the target printed, the experience can be run.
+
+The first limitation found concerns the Ground Place functionality which requires a [Vuforia Fusion Supported Device](https://library.vuforia.com/articles/Solution/vuforia-fusion-supported-devices.html).  
+
+Now is time to build our first Vuforia App. Here is the classic flow on Unity:
 
 0. Create an empty 3D Unity project.
 1. Create an ARCamera (Vuforia GameObject). It will import the Vuforia package / assets.
@@ -39,10 +43,10 @@ Check the `Development Build` and `Script Debugging` options if needed.
 
 According to the type of the input target (image, model or physical object), the Vuforia Asset Target and the database design is different.
 - Image: import an image to a dataset and set it to an ImageTarget
-- Model: use the *Model Target Generator* (MTG) to convert an existing 3D model into a Vuforia Engine dataset and set it to a ModelTarget.
-- Object: use the *Vuforia Object Scanner* (Android App) to scan a physical object, export it as an Object Data file and set the dataset to an ObjectTarget. 
+- Multi-Target: import a series of images composing a box
+- Model: use the *Model Target Generator* (MTG) to convert an existing 3D model into a Vuforia Engine dataset and set it to a ModelTarget
+- Object: use the *Vuforia Object Scanner* (Android App) to scan a physical object, export it as an Object Data file and set the dataset to an ObjectTarget
 
-A version using a plane material has to be explored.
 ```
 App test: One Image Target with a 3D Cube on it  
 APK size: 61,4MB  
@@ -50,7 +54,7 @@ CPU profil:
 - Application launch (from 0 to 8 seconds): the CPU usage vary between 9 and 34%
 - Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 14%
 ```
-Vuforia offered Virtual Buttons, understand a GameObject placed over a Target which detects when it is covered by user's hand. In order to impliment it, repeat the above Steps 0 to 8 and follow with:
+Vuforia features Virtual Buttons, understand a GameObject placed over a Target which detects when it is covered by user's hand. In order to impliment it, repeat the above Steps 0 to 8 and follow with:
 
 9. Select the Target and in the Behaviour Script component, unfold the Advanced options and Click to `Add Virtual Button`
 10. Set a name to the Virtual Button in its Behaviour Script and increase the sensitivity to HIGH
