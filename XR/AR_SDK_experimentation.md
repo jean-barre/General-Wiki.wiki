@@ -51,10 +51,39 @@ CPU profil:
 - Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 14%
 ```
 Vuforia offered Virtual Buttons, understand a GameObject placed over a Target which detects when it is covered by user's hand. In order to impliment it, repeat the above Steps 0 to 8 and follow with:
+
 9. Select the Target and in the Behaviour Script component, unfold the Advanced options and Click to `Add Virtual Button`
 10. Set a name to the Virtual Button in its Behaviour Script and increase the sensitivity to HIGH
 11. Set a position and size accordingly to the [Optimization recommendations](https://library.vuforia.com/content/vuforia-library/en/articles/Solution/Optimizing-Target-Detection-and-Tracking-Stability.html)
-12. Set a child GameObject to appear and act as a Button UI, the Virtual Button itself is not visible.
+12. Set a child GameObject to appear and act as a Button UI, the Virtual Button itself is not visible
+13. Set a C# Script to the Virtual Button to detect when it is Pressed and Released:
+```c#
+using UnityEngine;
+using Vuforia;
+
+public class VirtualButton : MonoBehaviour, IVirtualButtonEventHandler
+{
+
+    public GameObject virtualButtonGameObject;
+
+     // Use this for initialization
+    void Start ()
+    {
+        virtualButtonGameObject = GameObject.Find("VirtualButton");
+        virtualButtonGameObject.GetComponent<VirtualButtonBehaviour>().RegisterEventHandler(this);
+    }
+     
+    public void OnButtonPressed(VirtualButtonBehaviour vb)
+    {
+        Debug.Log("Button pressed");
+    }
+
+    public void OnButtonReleased(VirtualButtonBehaviour vb)
+    {
+        Debug.Log("Button released");
+    }
+}
+```
 ```
 App test: One Image Target with a Virtual Button and a 3D Cube on it  
 APK size: 61,4MB  
