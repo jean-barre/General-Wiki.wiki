@@ -22,6 +22,7 @@ Notes about [free and inspiring projects](Inspiring_Tech)
 Notes about [Cultural mediation](Cultural-mediation)  
 
 ### eXtended Reality
+[Unity and AR/VR training](Unity---AR---VR-training) plan  
 [XR inspiring projects](XR-projects)  
 [XR places and events](XR-places-events)  
 [VR Platforms and SDK](VR-Platforms-and-SDK)  
