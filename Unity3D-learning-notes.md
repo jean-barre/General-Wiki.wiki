@@ -107,7 +107,9 @@ Setup:
 Profiling is accessible from `Window > Profiler`.
 
 #### CubeSlide
-A 3D App with 24 Cube GameObject with simple textures.
-The average CPU usage is 17ms
-The SceneLoad is near 66ms (first peak)
-The fire particles animation is near 60ms (second peak)
+A 3D App with 24 Cube GameObject with simple textures.  
+The average CPU usage is 17ms  
+The SceneLoad is near 66ms (first peak)  
+The fire particles animation is near 60ms (second peak)  
+
+![alt text](img/profile/CubeSlide.png "CubeSlide Profile")
