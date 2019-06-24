@@ -102,3 +102,12 @@ Setup:
     - Create a MainMenu C# script loading the right scene when those buttons are clicked
 - Move out from the Player script any general action
 - Next is coming soon...
+
+### Profiling
+Profiling is accessible from `Window > Profiler`.
+
+#### CubeSlide
+A 3D App with 24 Cube GameObject with simple textures.
+The average CPU usage is 17ms
+The SceneLoad is near 66ms (first peak)
+The fire particles animation is near 60ms (second peak)
