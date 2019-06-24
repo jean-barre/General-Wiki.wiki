@@ -17,4 +17,5 @@ Le Jardin des Plantes - not experimented yet
 
 
 #### Events
-[NewImages](https://newimagesfestival.com/) - Forum des Images
+[NewImages](https://newimagesfestival.com/) - Forum des Images  
+During this festival, a series of conferences called "Rencontres Culture Numérique" happens.
