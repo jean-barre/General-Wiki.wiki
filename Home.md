@@ -25,6 +25,7 @@ Notes about [Cultural mediation](Cultural-mediation)
 [Unity and AR/VR training](Unity---AR---VR-training) plan  
 [XR inspiring projects](XR-projects)  
 [XR places and events](XR-places-events)  
+Notes taken during les [Recontres Culture Numérique](Rencontres-Culture-Num%C3%A9rique)  
 [VR Platforms and SDK](VR-Platforms-and-SDK)  
 [AR SDKs](AR_SDK_experimentation) state of art and experimentations  
 [Unity3D learning notes](Unity3D-learning-notes)  
