@@ -103,8 +103,22 @@ Setup:
 - Move out from the Player script any general action
 - Next is coming soon...
 
-### Profiling
+### CPU Profiling
 Profiling is accessible from `Window > Profiler`.
+
+#### Space Shooter
+A 2D App with on average: 4 2D Animated GameObjects in the Scene made of 512x512 pictures.  
+The average CPU usage is 6ms.  
+Regular peaks climb up the CPU usage to 8ms. The chart legend shows those peaks are due to V Sync count.  
+According to the Unity documentation, this Quality Option is described as:  
+>Choose to synchronize rendering with vertical blanks or not to synchronize at all. Unity can synchronize rendering with the refresh rate of the display device to avoid tearing artifacts.
+
+![alt text](img/profile/Space_Shooter_Vsync_on.png "Space Shooter Vsync On")
+
+I profiled the same game disabling the V Sync count Quality option. The result is an average of 4ms CPU usage:
+
+![alt text](img/profile/Space_Space_Shooter_Vsync_off.png "Space Shooter Vsync Off")
+
 
 #### CubeSlide
 A 3D App with 24 Cube GameObject with simple textures.  
