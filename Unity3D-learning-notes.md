@@ -107,7 +107,7 @@ Setup:
 Profiling is accessible from `Window > Profiler`.
 
 #### Space Shooter
-A 2D App with on average: 4 2D Animated GameObjects in the Scene made of 512x512 pictures.  
+A 2D App with a Post Processing Volume and on average 4 2D Animated GameObjects in the Scene made of 512x512 pictures.  
 The average CPU usage is 6ms.  
 Regular peaks climb up the CPU usage to 8ms. The chart legend shows those peaks are due to V Sync count.  
 According to the Unity documentation, this Quality Option is described as:  
@@ -119,6 +119,7 @@ I profiled the same game disabling the V Sync count Quality option. The result i
 
 ![alt text](img/profile/Space_Shooter_Vsync_off.png "Space Shooter Vsync Off")
 
+I profiled the same game disabling the Post Processing Volume, the CPU usage is unchanged.
 
 #### CubeSlide
 A 3D App with 24 Cube GameObject with simple textures.  
