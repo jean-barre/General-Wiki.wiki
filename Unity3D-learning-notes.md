@@ -123,7 +123,7 @@ I profiled the same game disabling the V Sync count Quality option. The result i
 ![alt text](img/profile/Space_Shooter_Vsync_off.png "Space Shooter Vsync Off")
 
 I profiled the same game disabling the Post Processing Volume, the CPU usage is unchanged.  
-I profiled the same game in its Mobile version on my Android Xiaomi MI 9 SE:
+I profiled the same game in its Mobile version on my Android Xiaomi MI 9 SE. The average CPU usage is 31ms.
 
 ![alt text](img/profile/Space_Shooter_mobile.png "Space Shooter Mobile")
 
