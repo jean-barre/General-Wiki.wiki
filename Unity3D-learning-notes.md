@@ -122,7 +122,10 @@ I profiled the same game disabling the V Sync count Quality option. The result i
 
 ![alt text](img/profile/Space_Shooter_Vsync_off.png "Space Shooter Vsync Off")
 
-I profiled the same game disabling the Post Processing Volume, the CPU usage is unchanged.
+I profiled the same game disabling the Post Processing Volume, the CPU usage is unchanged.  
+I profiled the same game in its Mobile version on my Android Xiaomi MI 9 SE:
+
+![alt text](img/profile/Space_Shooter_mobile.png "Space Shooter Mobile")
 
 #### CubeSlide
 A 3D App with on average 10 Cube GameObject with simple textures.  
