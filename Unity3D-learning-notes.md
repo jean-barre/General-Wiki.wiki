@@ -109,7 +109,7 @@ Profiling is accessible from `Window > Profiler`.
 #### Space Shooter
 A 2D App with a Post Processing Volume and on average 4 2D Animated GameObjects in the Scene made of 512x512 pictures.  
 
-![alt text](img/games/Space_Shooter.png "Space Shooter)
+![alt text](img/games/Space_Shooter.png "Space Shooter")
 
 The average CPU usage is 6ms.  
 Regular peaks climb up the CPU usage to 8ms. The chart legend shows those peaks are due to V Sync count.  
@@ -127,7 +127,7 @@ I profiled the same game disabling the Post Processing Volume, the CPU usage is 
 #### CubeSlide
 A 3D App with on average 10 Cube GameObject with simple textures.  
 
-![alt text](img/games/CubeSlide "CubeSlide")
+![alt text](img/games/CubeSlide.png "CubeSlide")
 
 The average CPU usage is 17ms  
 The SceneLoad is near 66ms (first peak)  
