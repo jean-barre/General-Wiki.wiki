@@ -117,7 +117,7 @@ According to the Unity documentation, this Quality Option is described as:
 
 I profiled the same game disabling the V Sync count Quality option. The result is an average of 4ms CPU usage:
 
-![alt text](img/profile/Space_Space_Shooter_Vsync_off.png "Space Shooter Vsync Off")
+![alt text](img/profile/Space_Shooter_Vsync_off.png "Space Shooter Vsync Off")
 
 
 #### CubeSlide
