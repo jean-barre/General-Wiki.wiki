@@ -51,5 +51,16 @@ Game's fluidity is much better.
 ### Royan
 An ImageTarget Vuforia Application, detecting an image of Royan's beach and displaying a simple 3D Cube on it.
 
+![alt text](img/games/Royan.png "Royan")
 
 The same applications but displaying a Virtual Button which is trigger when covered.
+
+### Gorilla
+An ImageTarget Vuforia Application, populated with LowPoly assets and an animated Gorilla.  
+
+![alt text](img/games/Gorilla.png "Gorilla")
+
+### Esthederm
+A Multi-ImagesTarget Vuforia Application, detecting multiple surfaces of a Cuboid.  
+
+![alt text](img/games/Esthederm.png "Esthederm")
