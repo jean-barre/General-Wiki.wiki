@@ -29,7 +29,6 @@ Now is time to build our first Vuforia App. Here is the classic flow on Unity:
 Check the `Development Build` and `Script Debugging` options if needed.
 4. Go to `Project Settings > Player Settings`:
     - Set a Package Name
-    - Set Minimum API Level to 7.0
     - Uncheck the Android TV Compatibility option
     - Check the Vuforia Augmented Reality Supported option of the XR Settings
 5. (opt) Enable the ARCore support in Vuforia Engine following this [guide](https://library.vuforia.com/content/vuforia-library/en/articles/Solution/arcore-with-vuforia.html)
@@ -40,6 +39,7 @@ Check the `Development Build` and `Script Debugging` options if needed.
     - if needed, Enable the Track Device Pose and Set Tracking Mode to POSITIONAL for Extended Tracking
 8. Set a Vuforia Asset Target and its Database file.
 9. Set a GameObject to appear when the "target" is detected. It must be set as a child of the Target GameObject.
+10. Set the correct World Center Mode: DEVICE, FIRST TARGET, TARGET according to the project in the ARCamera settings.
 
 According to the type of the input target (image, model or physical object), the Vuforia Asset Target and the database design is different.
 - Image: import an image to a dataset and set it to an ImageTarget
