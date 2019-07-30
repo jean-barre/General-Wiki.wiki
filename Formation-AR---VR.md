@@ -16,3 +16,24 @@ La création de modèles composés de points caractéristiques est basée sur le
 ARKit définit une phase d'expiration sur ses applications sauf si le compte développeur est activé.  
 
 Sketcher / dessiner des storyboard pour scénariser.  
+
+Afin de publier un package sur l'Asset Store d'Unity, je dois vérifier que je suis à l'origine de la totalité du code et je suis prêt à rendre tout accessible (royalty free).
+
+Le leap motion permet le suivi des mains sans gants et la reconnaissance de figures de doigts.
+
+Le HW pour l'AR: meta, MagicLeap, HoloLens aux prix respectifs de 1500€, 2500€, ~3000€.
+
+Oculus Rift vs HTC Vive:
+- un catalogue plus riche
+- des manettes plus ergonomiques, adaptées aux petites mains et prêtes au gaming
+- un tracking moins précis
+- des graphismes légèrement moins performant
+
+Mode de fonctionnement du HTC Vive (et probablement la majeur partie des headsets VR):
+1. Le casque calcule sa position en communiquant par infrarouge avec les Lighthouses au travers de ses alvéoles.
+2. Les contrôleurs calculent de manière similaire leur position et la communiquent au casque.
+3. Le casque transmet au PC (via USB) ces trois positions et orientations
+4. Le PC (via le moteur Unity) calcule l'image de l'environnement virtuel associé à ces positions.
+5. Le PC transmet au casque (via HDMI) l'image et le son calculés.
+
+Unity travaille avec des Quaternions au lieu des angles d'Euler pour les rotations afin d'éviter l'effet de Gimbal Lock (blocage de cadran).
