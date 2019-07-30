@@ -11,6 +11,9 @@ GameObject > Light > LightProbeGroup = modélisé dans Unity par une cage. Probe
 Les éléments dynamiques dans la cage reçoivent la lumière statique.  
 --> Quand l'environnement est connu il est préférable de définir des lumières / objets statiques.  
 
+Réflexion de la Skybox apparaît en jouant sur l'aspect métallique du Matériel.  
+Le ReflectionProbe permet de créer de la réflexion entre divers objets.  
+
 La création de modèles composés de points caractéristiques est basée sur les chaînes de Markov.  
 
 ARKit définit une phase d'expiration sur ses applications sauf si le compte développeur est activé.  
