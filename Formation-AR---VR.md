@@ -14,6 +14,8 @@ Les éléments dynamiques dans la cage reçoivent la lumière statique.
 Réflexion de la Skybox apparaît en jouant sur l'aspect métallique du Matériel.  
 Le ReflectionProbe permet de créer de la réflexion entre divers objets.  
 
+L'ambiance occlusion l'effet sombre qui est définit sur le contour.  
+
 La création de modèles composés de points caractéristiques est basée sur les chaînes de Markov.  
 
 ARKit définit une phase d'expiration sur ses applications sauf si le compte développeur est activé.  
