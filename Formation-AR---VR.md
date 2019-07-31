@@ -41,4 +41,8 @@ Mode de fonctionnement du HTC Vive (et probablement la majeur partie des headset
 4. Le PC (via le moteur Unity) calcule l'image de l'environnement virtuel associé à ces positions.
 5. Le PC transmet au casque (via HDMI) l'image et le son calculés.
 
+D'un objet physique en GameObject Unity:
+- objet industriel: outil de conception 3D (ProBuilder)
+- autre: utiliser la photogrammétrie et RealityCapture voir le [workflow Unity](https://unity3d.com/files/solutions/photogrammetry/Unity-Photogrammetry-Workflow_2017-07_v2.pdf)
+
 Unity travaille avec des Quaternions au lieu des angles d'Euler pour les rotations afin d'éviter l'effet de Gimbal Lock (blocage de cadran).
