@@ -43,6 +43,7 @@ Mode de fonctionnement du HTC Vive (et probablement la majeur partie des headset
 
 D'un objet physique en GameObject Unity:
 - objet industriel: outil de conception 3D (ProBuilder)
-- autre: utiliser la photogrammétrie et RealityCapture voir le [workflow Unity](https://unity3d.com/files/solutions/photogrammetry/Unity-Photogrammetry-Workflow_2017-07_v2.pdf)
+- autre: utiliser la photogrammétrie et RealityCapture voir le [workflow Unity](https://unity3d.com/files/solutions/photogrammetry/Unity-Photogrammetry-Workflow_2017-07_v2.pdf)  
+Obscura est une bonne application iPhone pour réaliser la prise d'images.  
 
 Unity travaille avec des Quaternions au lieu des angles d'Euler pour les rotations afin d'éviter l'effet de Gimbal Lock (blocage de cadran).
