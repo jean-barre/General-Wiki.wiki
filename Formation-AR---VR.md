@@ -48,15 +48,26 @@ Obscura est une bonne application iPhone pour réaliser la prise d'images.
 
 Unity travaille avec des Quaternions au lieu des angles d'Euler pour les rotations afin d'éviter l'effet de Gimbal Lock (blocage de cadran).
 
-Comparatifs Masques VR:
-+ HTC Vive:
-+ Oculus:
-+ Oculus Quest:
+Comparatifs Casques VR:  
+1. 3 DoF + manettes  
+    - ~200€, detecteur de présence, lentille OK, confortable OK, cible: YouTube et joueurs et events pas chers
+      + Oculus Go
+      + Samsung Gear
+2. 6 DoF + manettes, meilleur puissance
+    + HTC Vive / Oculus Rift: ~3000€ (PC + casque) grandes zones, meilleurs résolutions, latences, cible: professionnels
+    + Oculus Quest: ~500€ grand catalogue cible: jeu
+    + Pi MAX 5.5K
 
-Configuration minimale / optimale pour le développement:
+Configuration minimale / optimale pour le développement:  
+les graphistes ont besoin des plus grosses machines.
+1070M NVIDIA, DELL = stabilité / durabilité, les composants ont 6 mois d'age, alienware offre les derniers composants. Le meilleur: un alliage des deux. 
+portables XMG : machines à boitier clevo, carte mère de desktop dans un PC portable --> processeur non bridé.
+16 (voire 32) Go RAM, Disque dur SSD (voire M2), i7
 
-Configuration minimale / optimale pour l'exécution:
+WebXR avec Mozilla:  
+Peu d'intérêt tant que le marché n'est pas prêt.
 
-Principaux soucis techniques affrontés au cours de projets AR (calibrage?) et leur solutions:
+Principaux soucis techniques affrontés au cours de projets AR (calibrage?) et leur solutions:  
+ARKit plus stable à l'usure mais globalement pas de soucis de calibration même sur ARCore (voire Samsung Galaxy A5).
 
-WebVR avec Mozilla:
+Lara Croft (Go Touch VR) deux mains avec un seul controleur.
