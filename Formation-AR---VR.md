@@ -22,7 +22,8 @@ ARKit définit une phase d'expiration sur ses applications sauf si le compte dé
 
 Sketcher / dessiner des storyboard pour scénariser.  
 
-Afin de publier un package sur l'Asset Store d'Unity, je dois vérifier que je suis à l'origine de la totalité du code et je suis prêt à rendre tout accessible (royalty free).
+Afin de publier un package sur l'Asset Store d'Unity, je dois vérifier que je suis à l'origine de la totalité du code et je suis prêt à rendre tout accessible (royalty free).  
+on ne peut protéger quelqu'un qui a acheté un package de le partager.  
 
 Le leap motion permet le suivi des mains sans gants et la reconnaissance de figures de doigts.
 
@@ -71,3 +72,31 @@ Principaux soucis techniques affrontés au cours de projets AR (calibrage?) et l
 ARKit plus stable à l'usure mais globalement pas de soucis de calibration même sur ARCore (voire Samsung Galaxy A5).
 
 Lara Croft (Go Touch VR) deux mains avec un seul controleur.
+
+Le projet est contenu dans le dossier Assets et Project Settings, le reste peut être inclus dans un gitignore.
+A partir de 400K€ de CA, la licence Unity vaut 125$/poste.
+Les Unite sont des conférences intéressantes pour réaliser des contacts accessible en [redifférées](https://unite.unity.com/archive/2016)
+Les Game Jam permettent de donner de la visibilité et d'expérimenter le design de jeu vidéos.
+Documentation: Livres Programmation / Tête la première
+Game Programming Patterns.
+Unity 5 Game Optimization.
+Unity 5.x Shaders and Effects Cookbook (les techniques de réalisation de Shaders évoluent beaucoup).
+Abonnement Packt Pub constituent une très bonne édition.
+
+Outils de modélisation: 3DStudioMax, Maya, Blender, ProBuilder / ProGrid pour du proto
+Outils audio: Pro Tools, Audacity, Reaper
+Outils de texture: Substance Painter / Designer
+Chaines YouTube de tutoriel : Unity3D > playlist Tutorials et Brackeys
+
+Asset Store:
+- Unity Essentials / Asset Packs
+- Unity Technologies
+- SVG Importer
+- PlayMaker: créer des évènements sans taper de code
+- Text Mesh Pro
+- P.A.T.C.H: compilation dynamique
+- AAA - Tesselation
+- iTween, DOTwins, GOTween, LeanTween: courbe entre des points
+
+Veille
+Twitter: #unitytips #tips4unity @andytouch 
