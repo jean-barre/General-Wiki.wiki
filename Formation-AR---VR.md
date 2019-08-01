@@ -47,3 +47,14 @@ D'un objet physique en GameObject Unity:
 Obscura est une bonne application iPhone pour réaliser la prise d'images.  
 
 Unity travaille avec des Quaternions au lieu des angles d'Euler pour les rotations afin d'éviter l'effet de Gimbal Lock (blocage de cadran).
+
+Comparatifs Masques VR:
++ HTC Vive:
++ Oculus:
++ Oculus Quest:
+
+Configuration minimale / optimale pour le développement:
+
+Configuration minimale / optimale pour l'exécution:
+
+Principaux soucis techniques affrontés au cours de projets AR (calibrage?) et leur solutions:
