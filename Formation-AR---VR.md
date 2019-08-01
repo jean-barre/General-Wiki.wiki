@@ -58,3 +58,5 @@ Configuration minimale / optimale pour le développement:
 Configuration minimale / optimale pour l'exécution:
 
 Principaux soucis techniques affrontés au cours de projets AR (calibrage?) et leur solutions:
+
+WebVR avec Mozilla:
