@@ -140,6 +140,7 @@ De l'autre côté la marque allemande **XMG** semble offrir des machines portabl
 A partir de 400K€ de CA, la licence Unity vaut 125$/poste.  
 Les Unite sont des conférences intéressantes pour réaliser des contacts accessible en [redifférées](https://unite.unity.com/archive/2016).  
 Les Game Jam permettent de donner de la visibilité et d'expérimenter le design de jeu vidéos.  
+
 Documentation:
 - Livres Programmation / Tête la première
 - Game Programming Patterns.
@@ -147,6 +148,7 @@ Documentation:
 - Unity 5.x Shaders and Effects Cookbook (les techniques de réalisation de Shaders évoluent beaucoup).
 - Abonnement Packt Pub constituent une très bonne édition.
 
+Outils externes à Unity:
 - Outils de modélisation: 3DStudioMax, Maya, Blender, ProBuilder / ProGrid pour du proto  
 - Outils audio: Pro Tools, Audacity, Reaper   
 - Outils de texture: Substance Painter / Designer  
