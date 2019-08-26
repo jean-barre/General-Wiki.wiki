@@ -2,6 +2,8 @@
 A user friendly **Collaborate** option of Unity provides versioning through the editor cloud. It is preferred to Git for many users since it is simpler to use than Git itself. Will it remain free for long?  
 A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069) integrates a user interface for Git versioning in the editor. If configured, it also manages large file storage (Git LFS 2.0).
 
+For project versioning of a Unity project, only track the content of the Assets and Project Settings folders, the rest of it can be set in the gitignore.
+
 ### General  
 - Make use of layers, mainly as background and foreground
 - User input Degree Of Freedom is accessible through `Edit > Project Settings > Input`. 
@@ -16,9 +18,13 @@ It is usual to make use of the **PostProcessing v2** package. From Unity 2018.2+
 - Add a specific "Post Processing" layer to the Game
 - Add the `Post Processing Layer` component to the main camera. Set its layer to the freshly created
 - Create an empty GameObject, set its layer to the right one and add a `Post Processing Volume` component to it  
-The profile design may require to turn the Color Player settings from Gamma to Linear. Be aware this might increase the application CPU usage.
+The profile design may require to turn the Color Player settings from Gamma to Linear. Be aware this might increase the application CPU usage.  
 
-#### Populating the scene
+> Afin de publier un package sur l'Asset Store d'Unity, je dois vérifier que je suis à l'origine de la  
+> totalité du code et je suis prêt à rendre tout accessible (royalty free).  
+> on ne peut protéger quelqu'un qui a acheté un package de le partager.  
+
+### Populating the scene
 In order to populate a scene with models and behaviors, here are the main steps:
 - Drag a Sprite from the imported assets to the project hierarchy
 - Scale it
@@ -63,6 +69,19 @@ NB: the `AudioSource.PlayClipAtPoint(AudioClip, Camera.main.transform.position, 
 ### Lighting
 It is controlled by Light specific game objects such as **Directional Light**, **Point Light** or **Reflection Probe** and by parameters of Shaders: Metallic, Smoothness and Normal Map.
 
+**Baking** (calque qui superpose les informations de lumière sur les informations de couleur) gère la densité de l'environnement, l'origine de la lumière est fixé.  
+`Window > Rendering > Lighting Settings`  
+- La lumière "Baked" / statique met en lumière les GameObject statiques.  
+- La lumière "Realtime" / dynamique met en lumière les GameObject dynamiques.  
+`GameObject > Light > LightProbeGroup` = modélisé dans Unity par une cage. Probe = "sonde".  
+Les éléments dynamiques dans la cage reçoivent la lumière statique.  
+--> Quand l'environnement est connu il est préférable de définir des lumières / objets statiques.  
+
+La réflexion de la Skybox apparaît en jouant sur l'aspect métallique du Matériel.  
+Le **ReflectionProbe** permet de créer de la réflexion entre divers objets.  
+
+L'**ambiant occlusion** donne l'effet sombre définit sur le contour d'un objet.  
+
 ### Animations
 In order to give a GameObject a dynamic animation system, it is necessary to play with the Animator.
 - Create as many animation clips (in the Animation Window) as there are states for the GameObject (ex: idle, turn left, turn right)
@@ -70,6 +89,8 @@ In order to give a GameObject a dynamic animation system, it is necessary to pla
 - Create parameters and conditions for those transitions to be triggered
 - Create a dedicated script and assign it to the GameObject
 - Set a handle to the Animator and use methods such as `SetBool(string name, bool value)` to edit transitions parameter
+
+> Unity travaille avec des Quaternions au lieu des angles d'Euler pour les rotations afin d'éviter l'effet > de Gimbal Lock (blocage de cadran).
 
 ### Post Processing
 It is usual to set the **Color Space** to Linear: `Edit > Project Settings > Player > Color Space`. Another great trick is using Post Processing Profile:
@@ -102,3 +123,42 @@ Setup:
     - Create a MainMenu C# script loading the right scene when those buttons are clicked
 - Move out from the Player script any general action
 - Next is coming soon...
+
+### Unity / AR / VR Development Material
+Configuration minimale / optimale pour le développement:  
+- Carte graphique: NVIDIA 1070M
+- Processeur: i7
+- Mémoire vive: 16Go (voire 32Go) de RAM
+- Mémoire: Disque dur SSD (voire M2)
+
+Les modèles de la marque **DELL** offrent une grande stabilité et durabilité grâce à leurs composants qui ont en général 6 mois d'age à l'achat.  
+**Alienware** dispose de la même politique sur les composants.   
+Il est donc recommandé d'opter pour un Alienware conçu par DELL.  
+De l'autre côté la marque allemande **XMG** semble offrir des machines portables de grande qualité : machines à boitier clevo, carte mère de desktop dans un PC portable --> processeur non bridé.
+
+### Licensing and community
+A partir de 400K€ de CA, la licence Unity vaut 125$/poste.  
+Les Unite sont des conférences intéressantes pour réaliser des contacts accessible en [redifférées](https://unite.unity.com/archive/2016).  
+Les Game Jam permettent de donner de la visibilité et d'expérimenter le design de jeu vidéos.  
+Documentation:
+- Livres Programmation / Tête la première
+- Game Programming Patterns.
+- Unity 5 Game Optimization.
+- Unity 5.x Shaders and Effects Cookbook (les techniques de réalisation de Shaders évoluent beaucoup).
+- Abonnement Packt Pub constituent une très bonne édition.
+
+- Outils de modélisation: 3DStudioMax, Maya, Blender, ProBuilder / ProGrid pour du proto  
+- Outils audio: Pro Tools, Audacity, Reaper   
+- Outils de texture: Substance Painter / Designer  
+- Chaines YouTube de tutoriel : Unity3D > playlist Tutorials et Brackeys
+- Twitter: #unitytips #tips4unity @andytouch 
+
+The following Asset Store packages can be useful:
+- Unity Essentials / Asset Packs
+- Unity Technologies
+- SVG Importer
+- PlayMaker: créer des évènements sans taper de code
+- Text Mesh Pro
+- P.A.T.C.H: compilation dynamique
+- AAA - Tesselation
+- iTween, DOTwins, GOTween, LeanTween: courbe entre des points
