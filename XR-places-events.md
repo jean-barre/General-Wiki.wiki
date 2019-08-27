@@ -20,7 +20,9 @@ Le Mont Saint Michel: [Hololens experience](https://www.realite-virtuelle.com/re
 [NewImages](https://newimagesfestival.com/) - Forum des Images  
 During this festival, a series of conferences called "Rencontres Culture Numérique" happens. Please find the dedicated article from the Home page.
 
-Arles VR Festival.  
+Arles VR Festival: July - August.  
+
+Immersity à Angoulême: Octobre.
 
 ### Projects
 Some artists working around Graphics and XR:
