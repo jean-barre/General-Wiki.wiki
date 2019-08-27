@@ -21,8 +21,7 @@ Notes taken during a [Qt Virtual Summit](Qt_Virtual_Summit)
 Notes about [free and inspiring projects](Inspiring_Tech)  
 Notes about [Cultural mediation](Cultural-mediation)  
 
-### eXtended Reality
-[Unity and AR/VR training](Unity---AR---VR-training) plan  
+### eXtended Reality 
 [XR places, events, projects, games](XR-places-events)  
 Notes taken during les [Recontres Culture Numérique](Rencontres-Culture-Num%C3%A9rique)  
 [Unity3D learning notes](Unity3D-learning-notes)  
