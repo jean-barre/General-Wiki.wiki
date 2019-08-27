@@ -1,4 +1,19 @@
-## 0. State of Art
+## General
+
+In AR development, it is recommended to draw and sketch a scenario.
+ARKit looks more stable than ARCore toward calibration purpose but not big issue seems to be met with both SDKs.
+A good experience is when:
+- the graphic and audio quality are set at the right place
+- the environment calibration is done in a transparent way
+- it imposes a rythm with a growing intensity: cold open - introduction - escalation - climax
+
+## AR Headsets and its prices
+
+- meta supports 1M triangles / scene: 1500€
+- MagicLeap supports [200 - 400]K triangles / scene: 2500€
+- HoloLens supports 100K triangles / scene: ~3000€.
+
+## SDKs State of Art
 
 The following SDK were mentioned during my research:
 
@@ -15,7 +30,7 @@ The following SDK were mentioned during my research:
 - WayRay (Automotive)
 - ViewAR
 
-## 1. Vuforia
+### 1. Vuforia
 > In order to experiment this SDK features, you can import the Vuforia Sample Core from the Unity Asset Store in a new 3D project. It should automatically set the Sample Scenes in the Build Settings. Once the target printed, the experience can be run.
 
 The first limitation found concerns the Ground Place functionality which requires a [Vuforia Fusion Supported Device](https://library.vuforia.com/articles/Solution/vuforia-fusion-supported-devices.html).  
@@ -95,7 +110,7 @@ CPU profil:
 - Application launch (from 0 to 8 seconds): the CPU usage vary between 9 and 31%
 - Application use (from 8 to 20 seconds): the CPU usage vary between 9 and 16.5%
 ```
-## 2. ARCore
+### 2. ARCore
 
 *HelloAR*: detect any horizontal and vertical plane. Display a 3D Andy when a hit
 is detected.
@@ -105,11 +120,12 @@ is detected.
 *AugmentedImages*: could not be tested because the image database could not be
 created on MacOS X 10.9.
 
-## 3. AR Foundation
+### 3. AR Foundation
 
 Could not be tested because Unity 2018.1+ could not be opened on MacOS X 10.9.
+No big interest into this SDK since it is the features bottleneck between ARCore and ARKit.
 
-## 4. WebARonARCore
+### 4. WebARonARCore
 
 I followed a Medium post tutorial:
 ```
@@ -122,3 +138,5 @@ Virtual Reality experiences.
 
 In order to do so, I had to build WebARonARCore using my Linux machine.  
 But I could not find any Android device able to support ARCore APK Developer Preview 1 yet.
+
+This SDK is said to be the future since it requires no application installation. Nevertheless it is a bit too early since the market is not ready yet, from both popularity of the techno and material sides.
