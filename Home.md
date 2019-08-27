@@ -2,6 +2,9 @@ Welcome to the General-Wiki!
 
 Here you will find documentation about programming theory, development specifications and tools.
 
+Incoming topics:
+- Unity Pipeline rendering, forward rendering, shader optimization, GPGPU, Direct X12 engine
+
 ##### Table of Contents
 ### Programming
 [C++](CPP)  
