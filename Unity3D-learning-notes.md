@@ -1,3 +1,16 @@
+### Training plan
+Since the Unity3D development environment applied to eXtended Reality is a very large topic, I decided to be organized in the way to tackle it. In order to do so, I followed this training plan:
+
+1. I built my first game using the 10 first videos of [this](https://www.youtube.com/watch?v=j48LtUkZRjU&list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6) YouTube tutorial.
+
+2. I followed a Udemy Online [course](https://www.udemy.com/the-ultimate-guide-to-game-development-with-unity/) about 2D and 3D game design. The Unity Technology official instructor delivered me a certification.
+
+3. I experienced the Vuforia SDK.
+
+4. I did a two weeks training with the Tech'NSmile company based in Toulouse.  
+The first week was dedicated to SteamVR and VRTK SDKs.  
+The second week, we trained over the ARCore and ARKit SDKs.
+
 ### Collaboration
 A user friendly **Collaborate** option of Unity provides versioning through the editor cloud. It is preferred to Git for many users since it is simpler to use than Git itself. Will it remain free for long?  
 A plugin called [**Github for Unity**](https://assetstore.unity.com/packages/tools/version-control/github-for-unity-118069) integrates a user interface for Git versioning in the editor. If configured, it also manages large file storage (Git LFS 2.0).
