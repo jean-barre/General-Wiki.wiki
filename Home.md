@@ -9,6 +9,7 @@ Incoming topics:
 ### Programming
 [C++](CPP)  
 [C++ 11](CPP11)  
+[Qt](Qt)
 [GNU Debugger](GDB)  
 [Network Programming](Network)  
 [Moving from C++ to C#](CPPtoC%23)  
