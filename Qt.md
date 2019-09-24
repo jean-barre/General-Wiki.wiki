@@ -3,7 +3,8 @@ This document intends to gather coding guidelines for a Qt application.
 
 ### Qt Quick - QML and C++ interactions
 I wish to focus on the global design of the Qt Quick application, the interactions between C++ and QML.  
-In order to prevent C++ logic layer dependency on the QML presentation layer, it is recommended to expose the C++ class to the QML runtime.
+In order to prevent C++ logic layer dependency on the QML presentation layer, it is recommended to expose the C++ class to the QML runtime.  
+[This](https://doc.qt.io/qt-5/qtqml-cppintegration-topic.html) page showcase a way to do it.  
 
 Their are several ways to expose a C++ class. To quickly determine which integration method is appropriate for the situation, the following flowchart can be used:
 
