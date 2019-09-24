@@ -1,0 +1,10 @@
+This document intends to gather coding guidelines for a Qt application.  
+[This](https://doc.qt.io/qt-5/qtquick-bestpractices.html) page refers best practices in Qt Quick applications.
+
+### Qt Quick - QML and C++ interactions
+I wish to focus on the global design of the Qt Quick application, the interactions between C++ and QML.  
+In order to prevent C++ logic layer dependency on the QML presentation layer, it is recommended to expose the C++ class to the QML runtime.
+
+Their are several ways to expose a C++ class. To quickly determine which integration method is appropriate for the situation, the following flowchart can be used:
+
+![alt text](https://doc.qt.io/qt-5/images/cpp-qml-integration-flowchart.png)
