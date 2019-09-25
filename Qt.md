@@ -9,3 +9,6 @@ In order to prevent C++ logic layer dependency on the QML presentation layer, it
 Their are several ways to expose a C++ class. To quickly determine which integration method is appropriate for the situation, the following flowchart can be used:
 
 ![alt text](https://doc.qt.io/qt-5/images/cpp-qml-integration-flowchart.png)
+
+### Qt Language Bindings
+[This](https://wiki.qt.io/Language_Bindings) page refers all the possible bindings with the Qt framework.
