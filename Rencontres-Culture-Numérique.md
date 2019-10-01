@@ -13,7 +13,7 @@ La Ministère de la Culture, représenté par Sophie Lecointe, définit la thém
 - l'éducation aux médias et à l'information
 - la médiation
 
-L'invité d'honneur de cet année est Taïwan pour son large nombre de studios / scénaristes dédiés à la VR et l'impact des sociétés HTC Vive et Acer chez eux.
+L'invité d'honneur de cette année est Taïwan pour son large nombre de studios / scénaristes dédiés à la VR et l'impact des sociétés HTC Vive et Acer chez eux.
 
 Dans son action éducative auprès des jeunes, le Forum des images:
 - organise des projections
@@ -56,7 +56,9 @@ Le public équipé de Microsoft HoloLens tourne approx. 15 minutes autour de la 
 #### Emissive et Dassault: Scan Pyramids VR à la cité de l'architecture et du patrimoine
 En groupe de 5 personnes et accompagné d'un guide, le public se déplace dans une salle vide munie d'une paire de lunettes Oculus Rift et d'un sac à dos (contenant un PC MSI). Le système détecte les déplacement du public (Motion Capture) et représente chacun sous la forme d'un avatar pour éviter les collisions. L'utilisateur se déplace de zones en zones dans et autour de la pyramide.  
 Cela permet d'être projeté dans des endroits physiquement inaccessibles, à des époques ultérieures, d'être projeté dans une scène et de jouer sur l'échelle de grandeur.  
-La principale limite de ce projet est son prix de 32€ par personne pour une expérience de 45 minutes.
+La principale limite de ce projet est son prix de 32€ par personne pour une expérience de 45 minutes.  
+En voici le retour d'expérience:
+![alt text](img/emissive.jpg "Scan Pyramids VR RETEX")
 
 #### Immersive Learning Lab: Cabinet de VR au Museum National d'Histoires Naturelles
 Le cabinet dispose de 6 stations de 9m2 accueillant près de 50 personnes par jour pour une expérience de 30 minutes au prix de 5€. L'équipement: HTC Vive et PC Dell.  
