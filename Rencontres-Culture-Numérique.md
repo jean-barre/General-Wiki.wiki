@@ -58,7 +58,7 @@ En groupe de 5 personnes et accompagné d'un guide, le public se déplace dans u
 Cela permet d'être projeté dans des endroits physiquement inaccessibles, à des époques ultérieures, d'être projeté dans une scène et de jouer sur l'échelle de grandeur.  
 La principale limite de ce projet est son prix de 32€ par personne pour une expérience de 45 minutes.  
 En voici le retour d'expérience:
-![alt text](img/emissive.jpg "Scan Pyramids VR RETEX")
+![alt text](../img/emissive.jpg "Scan Pyramids VR RETEX")
 
 #### Immersive Learning Lab: Cabinet de VR au Museum National d'Histoires Naturelles
 Le cabinet dispose de 6 stations de 9m2 accueillant près de 50 personnes par jour pour une expérience de 30 minutes au prix de 5€. L'équipement: HTC Vive et PC Dell.  
