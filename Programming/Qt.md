@@ -13,3 +13,6 @@ Their are several ways to expose a C++ class. To quickly determine which integra
 
 ### Qt Language Bindings
 [This](https://wiki.qt.io/Language_Bindings) page refers all the possible bindings with the Qt framework.
+
+### Qt and C++ Standards
+Adopt new usage of the Qt library taking advantage of [C++11](https://woboq.com/blog/cpp11-in-qt5.html) and [C++14](https://woboq.com/blog/cpp14-in-qt.html).
