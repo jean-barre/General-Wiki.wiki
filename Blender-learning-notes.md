@@ -10,6 +10,8 @@ LMC stands for Left Mouse Click in opposition to RMC.
 | Alt-LMC | Rotate |
 | Alt-Ctrl-LMC | Slow Zoom |
 | Ctrl-I | _in edge or face mode_, Invert selection |
+| Shift-C | Move the cursor at the origin |
+| Numpad '/' | Isolate the selected object |
 
 ### Views
 | Keys | Action |
@@ -33,6 +35,11 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | Ctrl-R | Create an edge loop |
 | O | Enable proportional editing to affect neighbor (control the affected area using mouse's scroll)|
 | Ctrl-Shift-N | Edit normals |
+| Ctrl- B | Bevel (break corner) an edge or vertex |
+| I | Create a face inset (Press B to clip to mirror) |
+| K+Enter | Create vertices or edges using the knife |
+| K+C | Use the knife with constraints |
+| Shift-D | Duplicate |
 
 ### F2 addon
 | Keys | Action |
@@ -41,7 +48,7 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | F | _if one edge is selected_, Create a similar floating edge under the pointer and a face |
 
 ### Useful modifiers
-- Mirror
+- Mirror (enable clipping to merge central points)
 - Subdivision: soften edges by subdividing each face by 4
 - Solidify: apply thickness to faces
 
