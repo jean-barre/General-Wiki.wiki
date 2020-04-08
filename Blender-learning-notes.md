@@ -54,3 +54,4 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 
 ### Useful options
 - Shade smooth / flat: to enable normal blending. _This effect can be locally reduced by adding a edge loop / cut_.
+- Apply: Using Ctrl-A in Object-Mode. Useful to normalize a scaling or rotation operation.
