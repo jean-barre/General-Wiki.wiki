@@ -11,17 +11,21 @@ LMC stands for Left Mouse Click in opposition to RMC.
 | Alt-Ctrl-LMC | Slow Zoom |
 | Ctrl-I | _in edge or face mode_, Invert selection |
 | Shift-C | Move the cursor at the origin |
-| Numpad '/' | Isolate the selected object |
 
 ### Views
 | Keys | Action |
 |:---:|---|
 | Tab | Switch from Object to Edit Mode |
+| Numpad '/' | Switch to local view, isolate the selected object |
 | Alt-Z | Toggle X-Ray |
 | H | Hide selected vertices |
 | Alt-H | Unhide |
 
 Enable the wireframe view from the Viewport Overlay menu at the top right of the editor.
+
+### Cursor
+- Set object's origin in object mode with the Object menu
+- Move the cursor or an object using Shift-S
 
 ### Edition
 | Keys | Action |
@@ -29,8 +33,10 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | G | Grab (move) selected vertices |
 | G+G / G+Y | Grab along Y axis |
 | S | Scale selected vertices |
+| Alt-S | Scale along the normal |
 | R | Rotate selected vertices |
 | F | Create a face from selected vertices |
+| E | Extrude verteices, edges or faces |
 | X | Toggle the deletion menu |
 | Ctrl-R | Create an edge loop |
 | O | Enable proportional editing to affect neighbor (control the affected area using mouse's scroll)|
@@ -40,6 +46,9 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | K+Enter | Create vertices or edges using the knife |
 | K+C | Use the knife with constraints |
 | Shift-D | Duplicate |
+| Alt-D | Duplicate by instance |
+| Ctrl-F Grid Fill | Fill a hole automatically |
+| Shift-R | Repeat the previous operation |
 
 ### F2 addon
 | Keys | Action |
@@ -55,3 +64,7 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 ### Useful options
 - Shade smooth / flat: to enable normal blending. _This effect can be locally reduced by adding a edge loop / cut_.
 - Apply: Using Ctrl-A in Object-Mode. Useful to normalize a scaling or rotation operation.
+
+### Troubleshooting
+- Merge vertices to remove duplicated ones.
+- Recalculate normals inside : Ctrl-Shift-N
