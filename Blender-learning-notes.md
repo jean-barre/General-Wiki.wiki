@@ -56,6 +56,9 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | F | _if one vertex is selected_, Create a floating pointing under the pointer and a face |
 | F | _if one edge is selected_, Create a similar floating edge under the pointer and a face |
 
+### LoopTools addon
+Create standard shapes (bridge, circle, flatten etc...) from a selection.
+
 ### Useful modifiers
 - Mirror (enable clipping to merge central points)
 - Subdivision: soften edges by subdividing each face by 4
@@ -67,4 +70,5 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 
 ### Troubleshooting
 - Merge vertices to remove duplicated ones.
-- Recalculate normals inside : Ctrl-Shift-N
+- Recalculate normals inside : Ctrl-Shift-N.
+- Check scaling.
