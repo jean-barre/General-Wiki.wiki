@@ -11,6 +11,8 @@ LMC stands for Left Mouse Click in opposition to RMC.
 | Alt-Ctrl-LMC | Slow Zoom |
 | Ctrl-I | _in edge or face mode_, Invert selection |
 | Shift-C | Move the cursor at the origin |
+| Numpad 6 / 4 | Rotate view |
+| Numpad 5 | Switch between orthographic and user perspective views |
 
 ### Views
 | Keys | Action |
@@ -49,6 +51,7 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | Alt-D | Duplicate by instance |
 | Ctrl-F Grid Fill | Fill a hole automatically |
 | Shift-R | Repeat the previous operation |
+| Ctrl-RMC | Create a free vertex |
 
 ### F2 addon
 | Keys | Action |
