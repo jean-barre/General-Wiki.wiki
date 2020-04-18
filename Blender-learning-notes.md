@@ -66,6 +66,7 @@ Create standard shapes (bridge, circle, flatten etc...) from a selection.
 - Mirror (enable clipping to merge central points)
 - Subdivision: soften edges by subdividing each face by 4
 - Solidify: apply thickness to faces
+- Lattice: apply global scalling using a box. Vertices can be excluded through vertex group
 
 ### Useful options
 - Shade smooth / flat: to enable normal blending. _This effect can be locally reduced by adding a edge loop / cut_.
