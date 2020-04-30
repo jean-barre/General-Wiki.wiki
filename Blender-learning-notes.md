@@ -68,6 +68,8 @@ Create standard shapes (bridge, circle, flatten etc...) from a selection.
 - Solidify: apply thickness to faces
 - Lattice: apply global scalling using a box. Vertices can be excluded through vertex group
 
+NB: using Ctrl-L to make links can copy the modifiers of the active object to all the other selected
+
 ### Useful options
 - Shade smooth / flat: to enable normal blending. _This effect can be locally reduced by adding a edge loop / cut_.
 - Apply: Using Ctrl-A in Object-Mode. Useful to normalize a scaling or rotation operation.
