@@ -27,7 +27,7 @@ Notes about [Cultural mediation](Cultural-mediation)
 
 ### eXtended Reality 
 [XR places, events, projects, games](XR-places-events)  
-Notes taken during les [Recontres Culture Numérique](Rencontres-Culture-Num%C3%A9rique)  
+Notes taken during les [Rencontres Culture Numérique](Rencontres-Culture-Num%C3%A9rique)  
 [Unity3D learning notes](Unity3D-learning-notes)  
 [Unity 3D render pipelines](Unity-Render-Pipeline)  
 [VR learning notes](VR-learning-notes)  
