@@ -29,7 +29,7 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 - Set object's origin in object mode with the Object menu
 - Move the cursor or an object using Shift-S
 
-### Edition
+### Modeling
 | Keys | Action |
 |:---:|---|
 | G | Grab (move) selected vertices |
@@ -52,6 +52,12 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | Ctrl-F Grid Fill | Fill a hole automatically |
 | Shift-R | Repeat the previous operation |
 | Ctrl-RMC | Create a free vertex |
+
+### Texturing
+| Keys | Action |
+|:---:|---|
+| u | Access UV menu|
+| Ctrl-E | Access UV edge's menu, to mark or clear seams |
 
 ### F2 addon
 | Keys | Action |
