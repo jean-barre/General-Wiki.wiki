@@ -59,6 +59,21 @@ Enable the wireframe view from the Viewport Overlay menu at the top right of the
 | u | Access UV menu|
 | Ctrl-E | Access UV edge's menu, to mark or clear seams |
 
+Two kind of rendering engine: rasterizing (object projection) used for real time / video games, and, raytracing / photorealist, (respecting photon's trajectory) which is time consuming used for video making.
+
+Blender features the two king of engine. Eevee for rasterizing and Cycles for raytracing.
+
+Nodes:
+- Principle BSDF
+- Color Ramp
+- Texture Coordinate
+- Texture Nodes: Wave, Noise, Voronoi etc...
+
+BSD node properties:
+- specular: play with the highlights area to make reflective or diffuse objects.
+- roughness
+- metallic
+
 ### F2 addon
 | Keys | Action |
 |:---:|---|
