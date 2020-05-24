@@ -1,3 +1,6 @@
+Blender is the favorite open source 3D modeling software.
+The only limitation I found is in its integration with Unity. Even though the meshes are well imported, complex texture made from Blender shaders are not able to be imported into Unity. I tried with Blender 2.8 and Unity 2019.2, using an FBX export, the Blender file itself, a GLTF export and UniGLTF plugin.  
+
 The notes given in this document come from [this](https://www.youtube.com/watch?v=J5ypgPHKU1c&list=PLDHwkMpIGgVykmJ3wkFAMgce6AgbmD7kU) YouTube tutorial.
 
 ## 3D Viewport shortcuts reminder
