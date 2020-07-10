@@ -137,6 +137,18 @@ Setup:
 - Move out from the Player script any general action
 - Next is coming soon...
 
+### Saving Data
+Any asset is store using a binary or text format (according to the project settings). This is a serialized representation of this asset. In case of text format, the YAML is used.  
+This serialization enables Unity to make any object visible in the inspector.  
+Thus any custom C# class or struct can be visible in the inspector if marked as `[Serializable]`.  
+
+It is common to use a GameController singleton (DontDestroyOnLoad) to share data between scenes.  
+
+A scriptable data object is useful to have a specific asset containing the data. (ex: AR Core image database).  
+
+There are two methods for saving serializable objects locally on the running machine. Either using PlayerPrefs or using FileStreams.  
+The JsonUtility and BinaryFormatter are popular for data formatting.
+
 ### Game Profiling
 Profiling is accessible from `Window > Profiler`.
 
