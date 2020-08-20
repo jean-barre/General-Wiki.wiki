@@ -18,6 +18,12 @@ NVIDIA promotes its own SDK called NVIDIA Works, featuring graphics breakthrough
 
 In order to evoid motion sickness, it is common to maintain the CPU and GPU above 11ms / 90FPS.
 
+## VR Development
+
+In the past Unity plugins for VR development used to be platform dependant. Steam developed a plugin supported by its own VR headset.  
+Then VRTK came up, a free plugin managing the SteamVR one, the Oculus one, the VR simulator and others. It brought cross-platform development for the corresponding target headsets.  
+Recently Unity developed the XR Plugin Manager and the XR Interaction Toolkit which altogether provide more or less the same features.
+
 ## Headset: how it works
 
 Mode de fonctionnement du HTC Vive (et probablement la majeur partie des headsets VR):
